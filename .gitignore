@@ -1,0 +1,7 @@
+.venv/
+results/
+output.xml
+log.html
+report.html
+__pycache__/
+
